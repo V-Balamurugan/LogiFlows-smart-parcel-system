@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env1
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.db
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs and databases
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env*.example
+!.env.example
+!.env.render.example
+!.env.test.example
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Testing & Cache
+.pytest_cache/
+.coverage
+htmlcov/
+.vitest/
+test-results/
+playwright-report/
+
+# Local private credentials & DB backups (never commit secrets or binary dumps)
+artifacts/private/
+artifacts/backups/
+*Branch_Employee*.csv
+*firebase-adminsdk*.json
+firebase-adminsdk*.json
+*service-account*.json
+service-account*.json
+serviceAccountKey.json
+*.pem
+*.key
+*.sqlite
+
+# Phase 16 ML trained binaries & local benchmark dumps (artifacts stored in protected storage)
+ml_artifacts/
+*.joblib
+ml_benchmark_results.json
+
